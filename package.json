@@ -1,0 +1,43 @@
+{
+  "name": "museray-mcp",
+  "version": "1.0.0",
+  "description": "Official Remote MCP Server, CLI, and API examples for MuseRay AI — generate images, videos, music, speech & sound effects.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://museray.ai/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muserayai/museray-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/muserayai/museray-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "museray",
+    "ai-image-generator",
+    "ai-video-generator",
+    "ai-music-generator",
+    "text-to-speech",
+    "oauth2",
+    "cli"
+  ],
+  "bin": {
+    "museray": "./bin/museray.mjs",
+    "museray-mcp": "./bin/museray.mjs"
+  },
+  "files": [
+    "bin/",
+    "examples/",
+    "server.json",
+    "README.md",
+    "README.zh-CN.md",
+    "README.zh-TW.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

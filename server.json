@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.museray/mcp",
+  "title": "MuseRay AI",
+  "description": "Official Remote MCP Server for MuseRay AI — generate images, videos, music, speech & sound effects directly from Claude, Cursor, ChatGPT & Gemini.",
+  "websiteUrl": "https://museray.ai/mcp",
+  "repository": {
+    "url": "https://github.com/muserayai/museray-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.museray.ai/mcp"
+    }
+  ]
+}
