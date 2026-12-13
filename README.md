@@ -7,6 +7,8 @@
 [![Protocol](https://img.shields.io/badge/MCP-Streamable_HTTP-0f766e?style=flat-square)](https://modelcontextprotocol.io)
 [![Auth](https://img.shields.io/badge/Auth-OAuth_2.1_%7C_API_Key-7c3aed?style=flat-square)](https://museray.ai/settings/api-keys)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4b5563?style=flat-square)](./LICENSE)
+[![Glama MCP Server](https://glama.ai/mcp/servers/muserayai/museray-mcp/badges/score.svg)](https://glama.ai/mcp/servers/muserayai/museray-mcp)
+[![Glama MCP Connector](https://glama.ai/mcp/connectors/ai.museray/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.museray/mcp)
 
 Official Remote **Model Context Protocol (MCP)** server, zero-dependency **CLI**, and **HTTP API** examples for **[MuseRay AI](https://museray.ai)** — generate AI **images**, **videos**, **music**, **speech (TTS)**, and **sound effects** directly from Claude, Cursor, ChatGPT, Gemini, terminal workflows, and scripts.
 
@@ -15,6 +17,7 @@ Official Remote **Model Context Protocol (MCP)** server, zero-dependency **CLI**
 - **Transport**: Stateless Streamable HTTP (JSON-RPC 2.0)
 - **Authentication**: OAuth 2.1 (PKCE + Dynamic Client Registration + RFC 9728 discovery) or static Bearer API Key
 - **Interactive Docs & Dry-Run Explorer**: [https://museray.ai/mcp](https://museray.ai/mcp)
+- **Glama Directory**: [Server listing](https://glama.ai/mcp/servers/muserayai/museray-mcp) · [Remote Connector](https://glama.ai/mcp/connectors/ai.museray/mcp) (browse tools, quality score, and test online with MCP Inspector)
 
 ---
 
