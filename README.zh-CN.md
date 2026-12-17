@@ -7,6 +7,8 @@
 [![Protocol](https://img.shields.io/badge/MCP-Streamable_HTTP-0f766e?style=flat-square)](https://modelcontextprotocol.io)
 [![Auth](https://img.shields.io/badge/Auth-OAuth_2.1_%7C_API_Key-7c3aed?style=flat-square)](https://museray.ai/settings/api-keys)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4b5563?style=flat-square)](./LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-muserayai-museray-mcp-ac97ac3a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-muserayai-museray-mcp-ac97ac3a)
+
 
 **[MuseRay AI](https://museray.ai)** 官方远程 **Model Context Protocol (MCP)** 服务、零依赖 **CLI** 与 **HTTP API** 调用示例——支持直接在 Claude、Cursor、ChatGPT、Gemini、终端工作流和脚本中生成 AI **图像**、**视频**、**音乐**、**语音（TTS）** 与 **音效**。
 

@@ -9,6 +9,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-4b5563?style=flat-square)](./LICENSE)
 [![Glama MCP Server](https://glama.ai/mcp/servers/muserayai/museray-mcp/badges/score.svg)](https://glama.ai/mcp/servers/muserayai/museray-mcp)
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/ai.museray/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.museray/mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-muserayai-museray-mcp-ac97ac3a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-muserayai-museray-mcp-ac97ac3a)
+
 
 Official Remote **Model Context Protocol (MCP)** server, zero-dependency **CLI**, and **HTTP API** examples for **[MuseRay AI](https://museray.ai)** — generate AI **images**, **videos**, **music**, **speech (TTS)**, and **sound effects** directly from Claude, Cursor, ChatGPT, Gemini, terminal workflows, and scripts.
 
